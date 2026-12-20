@@ -1,0 +1,42 @@
+{
+  "source_vintage": "IMF Nigeria 2026 Article IV, June 2026 (Country Report 26/125)",
+  "investment": [
+    {"year": 2022, "status": "actual", "private_pct": 15.7, "public_pct": 1.8, "total_pct": 17.5},
+    {"year": 2023, "status": "actual", "private_pct": 14.6, "public_pct": 2.4, "total_pct": 17.0},
+    {"year": 2024, "status": "actual", "private_pct": 12.7, "public_pct": 3.5, "total_pct": 16.2},
+    {"year": 2025, "status": "estimate", "private_pct": 14.5, "public_pct": 2.7, "total_pct": 17.2},
+    {"year": 2026, "status": "projection", "private_pct": 14.6, "public_pct": 5.7, "total_pct": 20.3},
+    {"year": 2027, "status": "projection", "private_pct": 15.8, "public_pct": 4.6, "total_pct": 20.4}
+  ],
+  "fiscal": {
+    "debt_2025_pct_gdp": 36.1,
+    "debt_2026_pct_gdp": 35.4,
+    "interest_2026_pct": 9.4,
+    "nominal_growth_2026_pct": 19.9,
+    "real_growth_2026_pct": 4.1,
+    "gdp_deflator_2026_pct": 15.2,
+    "primary_deficit_2026_pct_gdp": 1.9,
+    "federal_interest_pct_revenue_2026": 53.7,
+    "financing_needs_2025_pct_gdp": 2.9,
+    "financing_needs_2026_pct_gdp": 5.3,
+    "potential_savings_upper_pct_gdp": 2.0
+  },
+  "pwt_11": {
+    "country": "NGA",
+    "start_year": 2013,
+    "end_year": 2023,
+    "emp_2013": 57.7522163391113,
+    "emp_2023": 84.5971527099609,
+    "rtfpna_2013": 1.06540131568909,
+    "rtfpna_2023": 0.987735211849213,
+    "labsh_2023": 0.31155726313591,
+    "delta_2023": 0.0281985551118851,
+    "rgdpna_2023": 1182955.75,
+    "rnna_2023": 10428547
+  },
+  "assumptions": {
+    "effective_public_investment": 1.0,
+    "alternative_capital_share": 0.35,
+    "target_annual_compound_growth_pct": 7.0
+  }
+}

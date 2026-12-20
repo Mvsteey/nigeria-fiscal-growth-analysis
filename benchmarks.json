@@ -1,0 +1,53 @@
+{
+  "debt": {
+    "lambda": -0.08757297748123434,
+    "interest_growth_pp": -3.1613844870725596,
+    "primary_deficit_pp": 1.9,
+    "implied_residual_pp": 0.5613844870725568,
+    "net_change_pp": -0.7000000000000028
+  },
+  "investment": {
+    "public_share_of_investment_ratio_increase_pct": 96.77419354838705
+  },
+  "pwt": {
+    "capital_share": 0.68844273686409,
+    "employment_log_growth_pct": 3.8173888330326764,
+    "tfp_log_growth_pct": -0.7569217178000898,
+    "physical_depreciation_pct": 2.8198555111885097
+  },
+  "ak": {
+    "target_continuous_pct": 6.765864847381481,
+    "required_B": 0.4722029733285709,
+    "historical_physical_output_capital_ratio": 0.11343437872984606,
+    "multiple": 4.16278537967016
+  },
+  "solow": {
+    "historical": {
+      "capital_share": 0.68844273686409,
+      "technology_growth": -0.024294786460166688,
+      "investment_elasticity": 2.2096828362616985,
+      "steady_state_output_gain_pct": 44.22001972130331,
+      "convergence_rate_pct": 1.310959964849761,
+      "initial_transition_bonus_pp": 0.5220987077557994,
+      "initial_aggregate_growth_continuous_pct": 1.9100088947718068
+    },
+    "alternative_capital_share": {
+      "capital_share": 0.35,
+      "technology_growth": -0.011644949504616765,
+      "investment_elasticity": 0.5384615384615384,
+      "steady_state_output_gain_pct": 9.33312961301821,
+      "convergence_rate_pct": 3.557287105943681,
+      "initial_transition_bonus_pp": 0.34522866815285297,
+      "initial_aggregate_growth_continuous_pct": 2.9981225507238527
+    },
+    "zero_technology_growth": {
+      "capital_share": 0.68844273686409,
+      "technology_growth": 0,
+      "investment_elasticity": 2.2096828362616985,
+      "steady_state_output_gain_pct": 44.22001972130331,
+      "convergence_rate_pct": 2.0678816826498503,
+      "initial_transition_bonus_pp": 0.823547921562276,
+      "initial_aggregate_growth_continuous_pct": 4.640936754594952
+    }
+  }
+}
